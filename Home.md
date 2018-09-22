@@ -23,6 +23,11 @@ Before moving further, let us see few reasons why pick and place robots are pref
 • They are flexible and have the appropriate design.
 • They are accurate.
 • They increase the safety of the working environment and actually never get tired.
+## 2. TYPES OF PICK AND PLACE ROBOTS:
+1. Robotic Arm
+Probably the most common type of pick and place robot is the robotic arm type; which typically come as 5 axis robots for standard pick and place application in plane, or 6 axis robots for more complex applications where the products needs twisting from the horizontal.
+
+
 
 
 
