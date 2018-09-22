@@ -1,5 +1,5 @@
 # Pertinent-Information
-## Sources
+## 1) Sources
 1. Debroh Levine Gera (2003).Ancient Greek Ideas on speech, Langauages, and Civilization.ISBN978-0-19-925616-7.Retrived 31 December 2007
 2. Currie, Adam (1999).”The History of Robotics”.Retrived 10 september 2007.
 3. How do RC servos Work?http//www.remodelrevies.com/howservoswork02.shtml
@@ -11,4 +11,5 @@
 9. Hunt.k and Primrose,E(1993).Assembly configurations of some in-parallel-actuated platforms.Journal of Robotic systems.6(6):703-720.
 10. http://www.youtube.com ,pic and place robot final year assignment mechatronics.
 11. http://www.slidshare.net/svsantoshkumar.pic-and-place-robot
+
 
